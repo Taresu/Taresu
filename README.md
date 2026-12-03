@@ -70,7 +70,7 @@ th4l3s_s4l4t4
 $ about --short
 Information Systems (UTFPR) | Full Stack Developer | DevSecOps
 Build & maintain web/mobile apps; automate infra; security in the SDLC
-UTFPR Portal (React/Volto · Plone 6) · Nerdz maintainer · VESPAS coordinator
+UTFPR Portal (React/Volto · Plone 6) · Nerdz maintainer · VESPAS volunteer
 
 $ mission
 Ship products, automate delivery, and secure systems end to end.
@@ -93,8 +93,8 @@ My focus spans **full-stack development**, **DevSecOps**, and **applied security
 ## Current Work
 
 ```git
-[+] Full Stack Developer.......... UTFPR Portal — React/Volto · Plone 6 · Python (present)
-[+] Coordinator & CTF............. V.E.S.P.A.S — Cybersecurity Extension + CTF Team (present)
+[+] Volunteer & CTF.............. V.E.S.P.A.S — Alerts Channel · Blue Team mentoring · CTF labs (present)
+[~] Past · Full Stack Developer... UTFPR Portal — React/Volto · Plone 6 · Python (Mar–Sep 2026)
 [~] Past · InfoSec Intern......... Volkswagen do Brasil — SOC · ISO 27001 · IAM
 [~] Past · DevOps Intern.......... Câmara Municipal de Curitiba — Ansible · Python automation
 [>] Full history & projects....... https://thales-salata.dev/
