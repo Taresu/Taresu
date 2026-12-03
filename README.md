@@ -65,7 +65,7 @@ th4l3s_s4l4t4
 $ about --short
 Infrastructure Analyst @ Magalu Cloud (Tooling & Access) | DevSecOps
 B.Sc. Information Systems (UTFPR) | automate infra; security in the SDLC
-Nerdz maintainer · VESPAS volunteer (Alerts Channel, Blue Team mentoring, CTF)
+VESPAS volunteer (Alerts Channel, Blue Team mentoring, CTF)
 
 $ mission
 Automate infrastructure, ship products, and secure systems end to end.
@@ -105,7 +105,6 @@ My background spans **DevOps and infrastructure automation**, **full-stack devel
 - **fail2ban role with Log4Shell detection** (Câmara Municipal de Curitiba): Ansible role with Nginx filters, including automatic banning of Log4Shell (CVE-2021-44228) exploitation attempts and obfuscated variants, tested with Molecule and `fail2ban-regex`.
 - **VoIP migration at scale** — Python/Selenium bot reconfigured ~370 phones (static IP → DHCP). → https://thales-salata.dev/#projetos
 - **TCC — Cybersecurity Education** (UTFPR, 2026): mixed-methods research; phishing simulations mapped to MITRE ATT&CK. Pilot mean score **7.54 → 9.85**. → https://thales-salata.dev/#projetos
-- **Nerdz** — cross-platform group-study app (React Native/Expo · NestJS · Prisma/PostgreSQL · AWS). → https://landing.nerdz.aurasec.dev/
 
 ## How I Work
 
