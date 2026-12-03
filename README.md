@@ -151,6 +151,19 @@ Prometheus/Grafana   -> metrics, dashboards and monitoring
 Docker/Nginx/Linux   -> services, reverse proxy and server operations
 ```
 
+### AI Agents
+
+<p>
+  <a href="https://docs.claude.com/en/docs/claude-code/overview" target="_blank"><img src="https://unpkg.com/@lobehub/icons-static-png@2.13.0/light/claudecode-color.png" height="35" alt="Claude Code"/></a>
+  <a href="https://developers.openai.com/codex/cli" target="_blank"><img src="https://unpkg.com/@lobehub/icons-static-png@2.13.0/light/codex-color.png" height="35" alt="Codex CLI"/></a>
+  <a href="https://antigravity.google/" target="_blank"><img src="https://unpkg.com/@lobehub/icons-static-png@2.13.0/light/antigravity-color.png" height="35" alt="Antigravity CLI"/></a>
+</p>
+
+```text
+Claude Code / Codex / Antigravity CLI -> agentic development, automation and code review
+MCP, tool calling, multi-agent        -> orchestrating agents with human review of AI-assisted code
+```
+
 ### Security (lab & study)
 
 <p>
