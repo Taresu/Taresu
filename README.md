@@ -63,7 +63,7 @@ $ whoami
 th4l3s_s4l4t4
 
 $ about --short
-Infrastructure Engineer @ Magalu Cloud (Identity & Access) | DevSecOps
+Infrastructure Engineer @ Magalu Cloud (Identity and Access Management (IAM)) | DevSecOps
 B.Sc. Information Systems (UTFPR) | automate infra; security in the SDLC
 VESPAS volunteer (Alerts Channel, Blue Team mentoring, CTF)
 
@@ -88,7 +88,7 @@ My background spans **DevOps and infrastructure automation**, **full-stack devel
 ## Current Work
 
 ```git
-[+] Infrastructure Engineer....... Magalu Cloud — Identity & Access (Nov 2026 – present)
+[+] Infrastructure Engineer....... Magalu Cloud — Identity and Access Management (IAM) (Nov 2026 – present)
 [+] Volunteer & CTF.............. V.E.S.P.A.S — Alerts Channel · Blue Team mentoring · CTF labs (present)
 [~] Past · Full Stack Developer... UTFPR Portal — React/Volto · Plone 6 · Python (Mar–Sep 2026)
 [~] Past · DevOps Intern.......... Câmara Municipal de Curitiba — Ansible · Python automation
