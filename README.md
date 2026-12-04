@@ -1,7 +1,7 @@
 <h1 align="center">TH4L3S $ S4L4T4</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&duration=2200&pause=900&color=00FF00&center=true&vCenter=true&width=900&lines=%3E+booting+developer+profile...;%3E+role%3A+Infrastructure+%C2%B7+DevSecOps+%C2%B7+Automation;%3E+stack%3A+Linux+%C2%B7+Ansible+%C2%B7+Python+%C2%B7+React;%3E+security%3A+OWASP+Top+10+%7C+MITRE+ATT%26CK;%3E+status%3A+build%2C+automate%2C+secure" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&duration=2200&pause=900&color=00FF00&center=true&vCenter=true&width=900&lines=%3E+booting+developer+profile...;%3E+role%3A+Infrastructure+%C2%B7+DevSecOps+%C2%B7+Automation;%3E+stack%3A+Linux+%C2%B7+Ansible+%C2%B7+Python+%C2%B7+React;%3E+security%3A+OWASP+Top+10+%7C+MITRE+ATT%26CK;%3E+motto%3A+infrastructure+as+code%2C+security+as+habit" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -192,7 +192,7 @@ Defense             -> fail2ban detection filters, OWASP Top 10 fixes, CTF chall
 
 ---
 
-<p align="center"><strong>[ status: build, automate, secure ]</strong></p>
+<p align="center"><strong>[ infrastructure as code, security as habit ]</strong></p>
 
 ```diff
 +             S
