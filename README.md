@@ -29,7 +29,7 @@ Outside work, I volunteer at [V.E.S.P.A.S](https://utfpr.curitiba.br/vespas/) (U
 | Project | What it does |
 | :--- | :--- |
 | **[VeriPkg](https://github.com/Taresu/veripkg)** | Verify files downloaded outside package managers with honest trust tiers: OpenPGP signature, pinned SHA-256, or unverified. _· Go, OpenPGP, SHA-256_ |
-| **[Preço Afiado](https://precoafiado.com.br/)** | Independent supplement guides & real-cost calculators (`239` whey & creatine products analyzed from labels, certifications, and lab reports; no paid spots). _· Python, SQLite, Astro, Cloudflare Workers_ |
+| **[Preço Afiado](https://precoafiado.com.br/)** | Independent buying guides, label analysis & objective side-by-side comparison (`239` whey & creatine products verified from official labels, certifications, and published lab reports; no paid placements). _· Python, SQLite, Astro, Cloudflare Workers_ |
 | **[Education Against Phishing](https://thales-salata.dev/phishing/)** | UTFPR final paper (`9.5`, 2026) turned into an interactive 40-year phishing journey, Portal Sophia MOOC, VESPAS Con 26 poster, and Tecnológica 2026 challenge (pilot `7.54 → 9.85`). _· Research, MITRE ATT&CK, MOOC_ |
 | **[AInjection (VESPAS CTF 2026)](https://github.com/vespas-utfpr/ainjection)** | Base challenge built for VESPAS CTF 2026 exploring prompt injection, trust boundaries, and OWASP GenAI Top 10 in LLM apps. _· TypeScript, OWASP GenAI Top 10_ |
 | **[VoIP Automation & Log4Shell fail2ban](https://thales-salata.dev/#projetos)** | Python/Selenium bot that migrated `~370` VoIP phones (static IP → DHCP), plus an Ansible/Molecule fail2ban role detecting obfuscated CVE-2021-44228 payloads. _· Python, Selenium, Ansible, Molecule_ |
