@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="162" viewBox="0 0 960 162" role="img" aria-label="S.G.A.R.B.I purple-team feedback loop: Scan, Gain Access, Analyze Impact, Report Clearly, Build Defenses, Improve Continuously">
+  <style>
+    .loop-flow {
+      stroke-dasharray: 8 14;
+      animation: loopflow 2.8s linear infinite;
+    }
+    @keyframes loopflow {
+      from { stroke-dashoffset: 44; }
+      to { stroke-dashoffset: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .loop-flow { animation: none !important; }
+    }
+  </style>
+  <defs>
+    <pattern id="sg-grid-dark" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#94A3B8" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="sg-grad-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F87171"/>
+      <stop offset="48%" stop-color="#F87171"/>
+      <stop offset="56%" stop-color="#00E599"/>
+      <stop offset="100%" stop-color="#00E599"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="959" height="161" rx="14" fill="#090F1E" stroke="#1E293B"/>
+  <rect x="1" y="1" width="958" height="160" rx="13.5" fill="url(#sg-grid-dark)"/>
+
+  <!-- Header -->
+  <text x="28" y="33" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#F1F5F9">S.G.A.R.B.I</text>
+  <text x="114" y="33" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#64748B">&#8212; surname as a purple-team feedback loop</text>
+
+  <circle cx="676" cy="29" r="3.5" fill="#F87171"/>
+  <text x="686" y="33" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#94A3B8">offense &amp; triage</text>
+  <circle cx="818" cy="29" r="3.5" fill="#00E599"/>
+  <text x="828" y="33" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#94A3B8">defense &amp; build</text>
+
+  <!-- Main horizontal connector behind cards -->
+  <line x1="96" y1="89" x2="866" y2="89" stroke="url(#sg-grad-dark)" stroke-width="2" stroke-opacity="0.55"/>
+
+  <!-- Feedback return loop along bottom -->
+  <path d="M 866 126 L 866 142 Q 866 146 860 146 L 102 146 Q 96 146 96 142 L 96 126" fill="none" stroke="#334155" stroke-width="1.2"/>
+  <path d="M 866 126 L 866 142 Q 866 146 860 146 L 102 146 Q 96 146 96 142 L 96 126" fill="none" stroke="#00E599" stroke-width="1.4" stroke-opacity="0.7" class="loop-flow"/>
+  <polygon points="96,127 92.5,134 99.5,134" fill="#00E599"/>
+
+  <!-- 6 Nodes -->
+  <rect x="28" y="52" width="136" height="74" rx="10" fill="#0F1629" stroke="#334155"/><rect x="28" y="52" width="136" height="3" rx="1.5" fill="#F87171"/><circle cx="96.0" cy="90" r="0" fill="none"/><rect x="40" y="64" width="24" height="24" rx="6" fill="rgba(248, 113, 113, 0.10)" stroke="#F87171" stroke-opacity="0.45"/><text x="52" y="81" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="13.5" font-weight="700" fill="#F87171">S</text><text x="40" y="105" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#F1F5F9">Scan</text><text x="40" y="119" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#64748B">attack surface</text><rect x="182" y="52" width="136" height="74" rx="10" fill="#0F1629" stroke="#334155"/><rect x="182" y="52" width="136" height="3" rx="1.5" fill="#F87171"/><circle cx="250.0" cy="90" r="0" fill="none"/><rect x="194" y="64" width="24" height="24" rx="6" fill="rgba(248, 113, 113, 0.10)" stroke="#F87171" stroke-opacity="0.45"/><text x="206" y="81" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="13.5" font-weight="700" fill="#F87171">G</text><text x="194" y="105" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#F1F5F9">Gain Access</text><text x="194" y="119" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#64748B">validate paths</text><rect x="336" y="52" width="136" height="74" rx="10" fill="#0F1629" stroke="#334155"/><rect x="336" y="52" width="136" height="3" rx="1.5" fill="#F87171"/><circle cx="404.0" cy="90" r="0" fill="none"/><rect x="348" y="64" width="24" height="24" rx="6" fill="rgba(248, 113, 113, 0.10)" stroke="#F87171" stroke-opacity="0.45"/><text x="360" y="81" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="13.5" font-weight="700" fill="#F87171">A</text><text x="348" y="105" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#F1F5F9">Analyze Impact</text><text x="348" y="119" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#64748B">real risk</text><rect x="490" y="52" width="136" height="74" rx="10" fill="#0F1629" stroke="#334155"/><rect x="490" y="52" width="136" height="3" rx="1.5" fill="#00E599"/><circle cx="558.0" cy="90" r="0" fill="none"/><rect x="502" y="64" width="24" height="24" rx="6" fill="rgba(0, 229, 153, 0.10)" stroke="#00E599" stroke-opacity="0.45"/><text x="514" y="81" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="13.5" font-weight="700" fill="#00E599">R</text><text x="502" y="105" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#F1F5F9">Report Clearly</text><text x="502" y="119" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#64748B">actionable</text><rect x="644" y="52" width="136" height="74" rx="10" fill="#0F1629" stroke="#334155"/><rect x="644" y="52" width="136" height="3" rx="1.5" fill="#00E599"/><circle cx="712.0" cy="90" r="0" fill="none"/><rect x="656" y="64" width="24" height="24" rx="6" fill="rgba(0, 229, 153, 0.10)" stroke="#00E599" stroke-opacity="0.45"/><text x="668" y="81" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="13.5" font-weight="700" fill="#00E599">B</text><text x="656" y="105" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#F1F5F9">Build Defenses</text><text x="656" y="119" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#64748B">hardening</text><rect x="798" y="52" width="136" height="74" rx="10" fill="#0F1629" stroke="#334155"/><rect x="798" y="52" width="136" height="3" rx="1.5" fill="#00E599"/><circle cx="866.0" cy="90" r="0" fill="none"/><rect x="810" y="64" width="24" height="24" rx="6" fill="rgba(0, 229, 153, 0.10)" stroke="#00E599" stroke-opacity="0.45"/><text x="822" y="81" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="13.5" font-weight="700" fill="#00E599">I</text><text x="810" y="105" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#F1F5F9">Improve</text><text x="810" y="119" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#64748B">continuously</text>
+</svg>
