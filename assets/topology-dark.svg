@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="288" viewBox="0 0 960 288" role="img" aria-label="Technical stack topology connected around a DevSecOps core: Infrastructure and Cloud, Security and IAM, Engineering, and AI Agents">
+  <style>
+    .wire-flow {
+      stroke-dasharray: 5 11;
+      animation: wireflow 2.2s linear infinite;
+    }
+    @keyframes wireflow {
+      from { stroke-dashoffset: 32; }
+      to { stroke-dashoffset: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .wire-flow { animation: none !important; }
+    }
+  </style>
+  <defs>
+    <pattern id="tp-grid-dark" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#94A3B8" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="tp-glow-dark" cx="50%" cy="50%" r="30%">
+      <stop offset="0%" stop-color="#00E599" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#00E599" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="959" height="287" rx="14" fill="#090F1E" stroke="#1E293B"/>
+  <rect x="1" y="1" width="958" height="286" rx="13.5" fill="url(#tp-grid-dark)"/>
+  <rect x="1" y="1" width="958" height="286" rx="13.5" fill="url(#tp-glow-dark)"/>
+
+  <!-- Circuit wires -->
+  <path d="M 448 79 L 472 79 Q 480 79 480 87 L 480 124" fill="none" stroke="#334155" stroke-width="1.5"/><path d="M 448 79 L 472 79 Q 480 79 480 87 L 480 124" fill="none" stroke="#00E599" stroke-width="1.5" stroke-opacity="0.7" class="wire-flow"/><path d="M 512 79 L 488 79 Q 480 79 480 87 L 480 124" fill="none" stroke="#334155" stroke-width="1.5"/><path d="M 512 79 L 488 79 Q 480 79 480 87 L 480 124" fill="none" stroke="#00E599" stroke-width="1.5" stroke-opacity="0.7" class="wire-flow"/><path d="M 448 209 L 472 209 Q 480 209 480 201 L 480 164" fill="none" stroke="#334155" stroke-width="1.5"/><path d="M 448 209 L 472 209 Q 480 209 480 201 L 480 164" fill="none" stroke="#00E599" stroke-width="1.5" stroke-opacity="0.7" class="wire-flow"/><path d="M 512 209 L 488 209 Q 480 209 480 201 L 480 164" fill="none" stroke="#334155" stroke-width="1.5"/><path d="M 512 209 L 488 209 Q 480 209 480 201 L 480 164" fill="none" stroke="#00E599" stroke-width="1.5" stroke-opacity="0.7" class="wire-flow"/>
+
+  <!-- Endpoints on cards -->
+  <circle cx="448" cy="79" r="3" fill="#00E599"/>
+  <circle cx="512" cy="79" r="3" fill="#00E599"/>
+  <circle cx="448" cy="209" r="3" fill="#00E599"/>
+  <circle cx="512" cy="209" r="3" fill="#00E599"/>
+
+  <!-- Cluster Cards -->
+  <rect x="24" y="24" width="424" height="110" rx="12" fill="#0F1629" stroke="#334155"/><circle cx="44" cy="51" r="3.5" fill="#00E599"/><text x="56" y="55" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#F1F5F9">Infrastructure &amp; Cloud</text><text x="428" y="55" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#64748B">automation &amp; runtime</text><line x1="42" y1="68" x2="430" y2="68" stroke="#1E293B"/><text x="44" y="92" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#94A3B8">Linux · Ansible · Molecule · Terraform · Docker</text><text x="44" y="114" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#94A3B8">Vagrant · Vault · Prometheus · Grafana · GitLab CI</text><rect x="512" y="24" width="424" height="110" rx="12" fill="#0F1629" stroke="#334155"/><circle cx="532" cy="51" r="3.5" fill="#00E599"/><text x="544" y="55" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#F1F5F9">Security &amp; IAM</text><text x="916" y="55" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#64748B">defense &amp; detection</text><line x1="530" y1="68" x2="918" y2="68" stroke="#1E293B"/><text x="532" y="92" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#94A3B8">IAM · Active Directory · OWASP Top 10 · MITRE ATT&amp;CK</text><text x="532" y="114" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#94A3B8">ISO 27001 · Axur · Prisma Cloud · fail2ban · Nmap</text><rect x="24" y="154" width="424" height="110" rx="12" fill="#0F1629" stroke="#334155"/><circle cx="44" cy="181" r="3.5" fill="#00E599"/><text x="56" y="185" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#F1F5F9">Engineering</text><text x="428" y="185" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#64748B">systems &amp; web</text><line x1="42" y1="198" x2="430" y2="198" stroke="#1E293B"/><text x="44" y="222" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#94A3B8">Python · Go · TypeScript · React · Volto / Plone 6</text><text x="44" y="244" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#94A3B8">NestJS · Astro · PostgreSQL · Prisma · Workers</text><rect x="512" y="154" width="424" height="110" rx="12" fill="#0F1629" stroke="#334155"/><circle cx="532" cy="181" r="3.5" fill="#00E599"/><text x="544" y="185" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#F1F5F9">AI Agents (J.A.R.V.I.S.)</text><text x="916" y="185" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#64748B">human-steered orchestration</text><line x1="530" y1="198" x2="918" y2="198" stroke="#1E293B"/><text x="532" y="222" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#94A3B8">Claude Code · Codex · Antigravity · MCP</text><text x="532" y="244" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#94A3B8">Anthropic API · LangChain · multi-agent workflows</text>
+
+  <!-- Center DevSecOps Core Node -->
+  <rect x="454" y="124" width="52" height="40" rx="8" fill="#090F1E" stroke="#00E599" stroke-width="1.5"/>
+  <text x="480" y="142" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" fill="#00E599">core</text>
+  <text x="480" y="155" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="9" fill="#64748B">sdlc</text>
+</svg>
