@@ -26,24 +26,22 @@ Outside work, I volunteer at [V.E.S.P.A.S](https://utfpr.curitiba.br/vespas/) (U
 
 ## Selected Work
 
-| Project | What it does | Stack |
-| :--- | :--- | :--- |
-| **[VeriPkg](https://github.com/Taresu/veripkg)** | Verify files downloaded outside package managers with honest trust tiers: OpenPGP signature, pinned SHA-256, or unverified. | `Go` · `OpenPGP` · `SHA-256` |
-| **[Preço Afiado](https://precoafiado.com.br/)** | Independent supplement guides & real-cost calculators (`239` whey & creatine products analyzed from labels, certifications, and lab reports; no paid spots). | `Python` · `SQLite` · `Astro` · `Workers` |
-| **[Education Against Phishing](https://thales-salata.dev/phishing/)** | UTFPR final paper (`9.5`, 2026) turned into an interactive 40-year phishing journey, Portal Sophia MOOC, VESPAS Con 26 poster, and Tecnológica 2026 challenge (pilot `7.54 → 9.85`). | `Research` · `MITRE ATT&CK` · `MOOC` |
-| **[AInjection (VESPAS CTF 2026)](https://github.com/vespas-utfpr/ainjection)** | Base challenge built for VESPAS CTF 2026 exploring prompt injection, trust boundaries, and OWASP GenAI Top 10 in LLM apps. | `TypeScript` · `OWASP GenAI` |
-| **[VoIP Automation & Log4Shell fail2ban](https://thales-salata.dev/#projetos)** | Python/Selenium bot that migrated `~370` VoIP phones (static IP → DHCP), plus an Ansible/Molecule fail2ban role detecting obfuscated CVE-2021-44228 payloads. | `Python` · `Ansible` · `Molecule` |
-| **[UTFPR Institutional Portal](https://www.utfpr.edu.br/)** | Accessible React/Volto + Plone 6 components aligned with Gov.br Design System 4.0 and GitLab CI/CD pipelines. | `React` · `Volto` · `Plone 6` |
+| Project | What it does |
+| :--- | :--- |
+| **[VeriPkg](https://github.com/Taresu/veripkg)** | Verify files downloaded outside package managers with honest trust tiers: OpenPGP signature, pinned SHA-256, or unverified. _· open source · Go, OpenPGP, SHA-256_ |
+| **[Preço Afiado](https://precoafiado.com.br/)** | Independent buying guides, label analysis & objective side-by-side comparison (`239` whey & creatine products verified from official labels, certifications, and published lab reports; no paid placements). _· live product, closed source · Python, SQLite, Astro, Cloudflare Workers_ |
+| **[Education Against Phishing](https://thales-salata.dev/phishing/)** | UTFPR final paper (`9.5`, 2026) turned into an interactive 40-year phishing journey, Portal Sophia MOOC, VESPAS Con 26 poster, and Tecnológica 2026 challenge (pilot `7.54 → 9.85`). _· live + paper · Research, MITRE ATT&CK, MOOC_ |
+| **[AInjection (VESPAS CTF 2026)](https://github.com/vespas-utfpr)** | Base challenge built for VESPAS CTF 2026 exploring prompt injection, trust boundaries, and OWASP GenAI Top 10 in LLM apps. _· private CTF repo · TypeScript, OWASP GenAI Top 10_ |
+| **[VoIP Automation & Log4Shell fail2ban](https://thales-salata.dev/#projetos)** | Python/Selenium bot that migrated `~370` VoIP phones (static IP → DHCP), plus an Ansible/Molecule fail2ban role detecting obfuscated CVE-2021-44228 payloads. _· internal, case study · Python, Selenium, Ansible, Molecule_ |
+| **[UTFPR Institutional Portal](https://www.utfpr.edu.br/)** | Accessible React/Volto + Plone 6 components aligned with Gov.br Design System 4.0 and GitLab CI/CD pipelines. _· live institutional · React, Volto, Plone 6, GitLab CI_ |
 
 ## Experience
 
-| Period | Role | Focus |
-| :--- | :--- | :--- |
-| `Nov 2026 – present` | **Infrastructure Engineer (IAM)** — [Magalu Cloud](https://magalu.cloud/) | Internal identity, access, automation, and connectivity tooling (remote) |
-| `2025 – present` | **Volunteer (Alerts & Blue Team)** — [V.E.S.P.A.S / UTFPR](https://utfpr.curitiba.br/vespas/) | Critical CVE alerts (`CVSS 10.0`), Blue Team mentoring, site & Notion |
-| `Mar – Sep 2026` | **Full Stack Developer** — UTFPR Portal | React/Volto, Plone 6, security fixes & GitLab CI/CD *(de facto maintainer)* |
-| `Mar 2025 – Jul 2026` | **DevOps Intern** — Curitiba City Council | Ansible, Vagrant, Molecule, LDAP/SSO, `~370` VoIP phones automated |
-| `May 2024 – Feb 2025` | **Information Security Intern** — Volkswagen do Brasil | Active Directory IAM, SOC (Axur, Prisma Cloud), ISO 27001 *(no pentesting autonomous cars: least privilege)* |
+- **Infrastructure Engineer (IAM)** · [Magalu Cloud](https://magalu.cloud/) — *Nov 2026 – present*<br />Internal identity, access, automation, and connectivity tooling (remote).
+- **Volunteer (Alerts & Blue Team)** · [V.E.S.P.A.S / UTFPR](https://utfpr.curitiba.br/vespas/) — *2025 – present*<br />Critical CVE alerts (`CVSS 10.0`), Blue Team mentoring, website & Notion.
+- **Full Stack Developer** · UTFPR Portal — *Mar – Sep 2026*<br />React/Volto, Plone 6, Gov.br DS 4.0, security fixes & GitLab CI/CD *(de facto maintainer)*.
+- **DevOps Intern** · Curitiba City Council — *Mar 2025 – Jul 2026*<br />Ansible, Vagrant, Molecule, LDAP/SSO, and `~370` VoIP phones migrated to DHCP.
+- **Information Security Intern** · Volkswagen do Brasil — *May 2024 – Feb 2025*<br />Active Directory IAM, SOC (Axur, Prisma Cloud), ISO 27001 *(no pentesting autonomous cars: least privilege)*.
 
 ## Stack & Topology
 
@@ -77,7 +75,11 @@ Outside work, I volunteer at [V.E.S.P.A.S](https://utfpr.curitiba.br/vespas/) (U
 RkxBR3tpbmZyNF9hc19jMGRlX3MzY3VyaXR5X2FzX2g0Yml0fQ==
 ```
 
-<sub><code>echo RkxBR3tpbmZyNF9hc19jMGRlX3MzY3VyaXR5X2FzX2g0Yml0fQ== | base64 -d</code></sub>
+<sub><code>echo RkxBR3tpbmZyNF9hc19jMGRlX3MzY3VyaXR5X2FzX2g0Yml0fQ== | base64 -d</code> · <a href="https://github.com/Taresu/Taresu/issues/new?title=%5BCTF%5D+Verify+flag&amp;body=FLAG%7Bpaste_decoded_flag_here%7D">Submit flag via GitHub Issue</a> to claim your handle below (strictly validated; no free-form text).</sub>
+
+<!-- CTF-SOLVERS:START -->
+**Verified solvers (0):** _none yet — be the first._
+<!-- CTF-SOLVERS:END -->
 
 </details>
 

@@ -62,13 +62,13 @@
 
   <!-- Status line -->
   <circle cx="320" cy="54" r="4" fill="#00E599" class="pulse-dot"/>
-  <text x="334" y="58" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#94A3B8">online &#183; curitiba, br &#183; iam @ magalu cloud</text>
+  <text x="334" y="58" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#A8B8CD">online &#183; curitiba, br &#183; iam @ magalu cloud</text>
 
   <!-- Primary Name -->
   <text x="316" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="38" font-weight="700" letter-spacing="-0.8" fill="#F1F5F9">Thales Sgarbi Salata</text>
 
   <!-- Handle and domains -->
-  <text x="316" y="140" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="14.5" fill="#94A3B8">@Taresu  /  Infrastructure &#183; DevSecOps &#183; Cybersecurity &#183; AI Agents</text>
+  <text x="316" y="140" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="14.5" fill="#A8B8CD">@Taresu  /  Infrastructure &#183; DevSecOps &#183; Cybersecurity &#183; AI Agents</text>
 
   <!-- Motto strip -->
   <rect x="316" y="166" width="3" height="26" rx="1.5" fill="#00E599"/>
@@ -76,5 +76,5 @@
 
   <!-- Bottom telemetry -->
   <line x1="316" y1="210" x2="912" y2="210" stroke="#1E293B"/>
-  <text x="316" y="232" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#64748B">B.Sc. Information Systems (UTFPR)  &#183;  V.E.S.P.A.S Volunteer  &#183;  Possamai Software Studio</text>
+  <text x="316" y="232" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8B9DB5">B.Sc. Information Systems (UTFPR)  &#183;  V.E.S.P.A.S Volunteer  &#183;  Possamai Software Studio</text>
 </svg>
