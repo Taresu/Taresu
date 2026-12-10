@@ -31,7 +31,7 @@ Outside work, I volunteer at [V.E.S.P.A.S](https://utfpr.curitiba.br/vespas/) (U
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Project | What it does |
 | :---: | :--- | :--- |
 | <img src="assets/projects/thumb-tcc.webp" width="64" height="42" alt="" /> | **[Education Against Phishing](https://thales-salata.dev/phishing/)** | UTFPR final paper (`9.5`, 2026) turned into an interactive journey through phishing from the 1980s to the 2020s, Portal Sophia MOOC, VESPAS Con 26 poster, and Tecnológica 2026 challenge (pilot `7.54 → 9.85`). _· live + paper · Research, MITRE ATT&CK, MOOC_ |
-| <img src="assets/projects/thumb-ainjection.webp" width="64" height="42" alt="" /> | **[AInjection (VESPAS CTF 2026)](https://github.com/vespas-utfpr)** | Base challenge built for VESPAS CTF 2026 exploring prompt injection, trust boundaries, and OWASP GenAI Top 10 in LLM apps. _· private CTF repo · TypeScript, OWASP GenAI Top 10_ |
+| <img src="assets/projects/thumb-ainjection.webp" width="64" height="42" alt="" /> | **[AInjection (VESPAS CTF 2026)](https://thales-salata.dev/ainjection/)** | Base challenge built for VESPAS CTF 2026 exploring prompt injection, trust boundaries, and OWASP GenAI Top 10 in LLM apps. _· private CTF repo · TypeScript, OWASP GenAI Top 10_ |
 
 ### Personal · open source
 
