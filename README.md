@@ -40,7 +40,13 @@ Outside work, I volunteer at [V.E.S.P.A.S](https://utfpr.curitiba.br/vespas/) (U
 | <img src="assets/projects/thumb-guide2achieve.webp" width="64" height="42" alt="" /> | **[Guide2Achieve](https://github.com/Taresu/Guide2Achieve)** | Every Steam achievement you unlock becomes a trophy, right on top of your game, with tiers set by global rarity. _· open source, pre-release · Python, Qt, Linux (X11)_ |
 | <img src="assets/projects/thumb-veripkg.webp" width="64" height="42" alt="" /> | **[VeriPkg](https://github.com/Taresu/veripkg)** | Verify files downloaded outside package managers with honest trust tiers: OpenPGP signature, pinned SHA-256, or unverified. _· open source · Go, OpenPGP, SHA-256_ |
 
-<p align="center"><em>Stay tuned for the next chapters…</em></p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/next-chapters-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/next-chapters-light.svg" />
+    <img alt="Stay tuned for the next chapters…" src="assets/next-chapters-dark.svg" width="560" />
+  </picture>
+</p>
 
 ### For organizations
 
