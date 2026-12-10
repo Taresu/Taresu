@@ -44,7 +44,7 @@ Outside work, I volunteer at [V.E.S.P.A.S](https://utfpr.curitiba.br/vespas/) (U
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/next-chapters-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="assets/next-chapters-light.svg" />
-    <img alt="Stay tuned for the next chapters…" src="assets/next-chapters-dark.svg" width="560" />
+    <img alt="Stay tuned for the next chapters…" src="assets/next-chapters-dark.svg" width="420" />
   </picture>
 </p>
 

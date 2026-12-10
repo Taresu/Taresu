@@ -1,8 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="720" height="96" viewBox="0 0 720 96" role="img" aria-label="Stay tuned for the next chapters…">
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="44" viewBox="0 0 420 44" role="img" aria-label="Stay tuned for the next chapters…">
   <style>
-    .type { animation: type 8s steps(32, end) infinite; }
-    .caret { animation: type 8s steps(32, end) infinite; }
+    .type, .caret { animation: type 8s steps(32, end) infinite; }
     .caret rect { animation: blink 0.9s steps(1, end) infinite; }
     .dots { animation: dots 8s linear infinite; }
     .dot { animation: pulse 1.2s ease-in-out infinite; }
@@ -11,16 +10,16 @@
     .sweep { animation: sweep 2.4s cubic-bezier(.45, 0, .2, 1) infinite; }
     @keyframes type {
       0%, 6% { transform: translateX(0); }
-      42%, 82% { transform: translateX(400px); }
+      42%, 82% { transform: translateX(280px); }
       96%, 100% { transform: translateX(0); }
     }
     @keyframes dots { 0%, 42% { opacity: 0; } 43%, 81% { opacity: 1; } 82%, 100% { opacity: 0; } }
     @keyframes blink { 0% { opacity: 1; } 50% { opacity: 0; } }
-    @keyframes pulse { 0%, 100% { opacity: .25; transform: translateY(0); } 50% { opacity: 1; transform: translateY(-3px); } }
-    @keyframes sweep { from { transform: translateX(-140px); } to { transform: translateX(480px); } }
+    @keyframes pulse { 0%, 100% { opacity: .3; transform: translateY(0); } 50% { opacity: 1; transform: translateY(-2px); } }
+    @keyframes sweep { from { transform: translateX(-90px); } to { transform: translateX(300px); } }
     @media (prefers-reduced-motion: reduce) {
       .type, .caret, .caret rect, .dots, .dot, .sweep { animation: none !important; }
-      .type { transform: translateX(460px); }
+      .type { transform: translateX(280px); }
       .caret { display: none; }
       .dot { opacity: 1; }
     }
@@ -31,17 +30,18 @@
       <stop offset=".5" stop-color="#00E599" stop-opacity="1"/>
       <stop offset="1" stop-color="#00E599" stop-opacity="0"/>
     </linearGradient>
-    <clipPath id="track-dark"><rect x="120" y="68" width="480" height="4" rx="2"/></clipPath>
+    <clipPath id="track-dark"><rect x="60" y="33" width="300" height="2" rx="1"/></clipPath>
+    <mask id="typed-dark" maskUnits="userSpaceOnUse" x="0" y="0" width="420" height="44">
+      <rect class="type" x="-227" y="0" width="282" height="44" fill="#fff"/>
+    </mask>
   </defs>
-  <rect x="0.5" y="0.5" width="719" height="95" rx="12" fill="#090F1E" stroke="#1E293B"/>
-  <text x="138" y="44" textLength="400" lengthAdjust="spacingAndGlyphs" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="19" font-style="italic" fill="#E2E8F0">Stay tuned for the next chapters</text>
-  <rect class="type" x="136" y="22" width="408" height="30" fill="#090F1E"/>
+  <text x="55" y="20" textLength="280" lengthAdjust="spacingAndGlyphs" mask="url(#typed-dark)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-style="italic" fill="#A8B8CD">Stay tuned for the next chapters</text>
   <g class="dots" fill="#00E599">
-    <circle class="dot" cx="550" cy="42" r="2.6"/>
-    <circle class="dot" cx="562" cy="42" r="2.6"/>
-    <circle class="dot" cx="574" cy="42" r="2.6"/>
+    <circle class="dot" cx="343" cy="18" r="1.8"/>
+    <circle class="dot" cx="351" cy="18" r="1.8"/>
+    <circle class="dot" cx="359" cy="18" r="1.8"/>
   </g>
-  <g class="caret"><rect x="138" y="27" width="9" height="21" fill="#00E599"/></g>
-  <rect x="120" y="68" width="480" height="4" rx="2" fill="#1E293B"/>
-  <g clip-path="url(#track-dark)"><rect class="sweep" x="120" y="68" width="140" height="4" fill="url(#glow-dark)"/></g>
+  <g class="caret"><rect x="55" y="9" width="6" height="14" fill="#00E599"/></g>
+  <rect x="60" y="33" width="300" height="2" rx="1" fill="#1E293B"/>
+  <g clip-path="url(#track-dark)"><rect class="sweep" x="60" y="33" width="90" height="2" fill="url(#glow-dark)"/></g>
 </svg>
