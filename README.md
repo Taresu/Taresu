@@ -59,7 +59,7 @@ Outside work, I volunteer at [V.E.S.P.A.S](https://utfpr.curitiba.br/vespas/) (U
 ## Experience
 
 - **Infrastructure Engineer (IAM)** · [Magalu Cloud](https://magalu.cloud/) — *Nov 2026 – present*<br />Internal identity, access, automation, and connectivity tooling (remote).
-- **Volunteer (Alerts & Blue Team)** · [V.E.S.P.A.S / UTFPR](https://utfpr.curitiba.br/vespas/) — *2025 – present*<br />Critical CVE alerts (`CVSS 10.0`), Blue Team mentoring, website & Notion.
+- **Volunteer (Alerts & Blue Team)** · [V.E.S.P.A.S / UTFPR](https://linktr.ee/vespas_utfpr) — *2025 – present*<br />Critical CVE alerts (`CVSS 10.0`), Blue Team mentoring, website & Notion.
 - **Full Stack Developer** · UTFPR Portal — *Mar – Sep 2026*<br />React/Volto, Plone 6, Gov.br DS 4.0, security fixes & GitLab CI/CD *(de facto maintainer)*.
 - **DevOps Intern** · Curitiba City Council — *Mar 2025 – Jul 2026*<br />Ansible, Vagrant, Molecule, LDAP/SSO, and `~370` VoIP phones migrated to DHCP.
 - **Information Security Intern** · Volkswagen do Brasil — *May 2024 – Feb 2025*<br />Active Directory IAM, SOC (Axur, Prisma Cloud), ISO 27001 *(no pentesting autonomous cars: least privilege)*.
