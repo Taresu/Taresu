@@ -28,25 +28,25 @@ Outside work, I volunteer at [V.E.S.P.A.S](https://utfpr.curitiba.br/vespas/) (U
 
 ### Academic & outreach
 
-| | Project | What it does |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Project | What it does |
 | :---: | :--- | :--- |
-| <img src="assets/projects/thumb-tcc.webp" width="52" height="34" alt="" /> | **[Education Against Phishing](https://thales-salata.dev/phishing/)** | UTFPR final paper (`9.5`, 2026) turned into an interactive journey through phishing from the 1980s to the 2020s, Portal Sophia MOOC, VESPAS Con 26 poster, and Tecnológica 2026 challenge (pilot `7.54 → 9.85`). _· live + paper · Research, MITRE ATT&CK, MOOC_ |
-| <img src="assets/projects/thumb-ainjection.webp" width="52" height="34" alt="" /> | **[AInjection (VESPAS CTF 2026)](https://github.com/vespas-utfpr)** | Base challenge built for VESPAS CTF 2026 exploring prompt injection, trust boundaries, and OWASP GenAI Top 10 in LLM apps. _· private CTF repo · TypeScript, OWASP GenAI Top 10_ |
+| <img src="assets/projects/thumb-tcc.webp" width="64" height="42" alt="" /> | **[Education Against Phishing](https://thales-salata.dev/phishing/)** | UTFPR final paper (`9.5`, 2026) turned into an interactive journey through phishing from the 1980s to the 2020s, Portal Sophia MOOC, VESPAS Con 26 poster, and Tecnológica 2026 challenge (pilot `7.54 → 9.85`). _· live + paper · Research, MITRE ATT&CK, MOOC_ |
+| <img src="assets/projects/thumb-ainjection.webp" width="64" height="42" alt="" /> | **[AInjection (VESPAS CTF 2026)](https://github.com/vespas-utfpr)** | Base challenge built for VESPAS CTF 2026 exploring prompt injection, trust boundaries, and OWASP GenAI Top 10 in LLM apps. _· private CTF repo · TypeScript, OWASP GenAI Top 10_ |
 
 ### Personal · open source
 
-| | Project | What it does |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Project | What it does |
 | :---: | :--- | :--- |
-| <img src="assets/projects/thumb-guide2achieve.webp" width="52" height="34" alt="" /> | **[Guide2Achieve](https://github.com/Taresu/Guide2Achieve)** | Every Steam achievement you unlock becomes a trophy, right on top of your game, with tiers set by global rarity. _· open source, pre-release · Python, Qt, Linux (X11)_ |
-| <img src="assets/projects/thumb-veripkg.webp" width="52" height="34" alt="" /> | **[VeriPkg](https://github.com/Taresu/veripkg)** | Verify files downloaded outside package managers with honest trust tiers: OpenPGP signature, pinned SHA-256, or unverified. _· open source · Go, OpenPGP, SHA-256_ |
+| <img src="assets/projects/thumb-guide2achieve.webp" width="64" height="42" alt="" /> | **[Guide2Achieve](https://github.com/Taresu/Guide2Achieve)** | Every Steam achievement you unlock becomes a trophy, right on top of your game, with tiers set by global rarity. _· open source, pre-release · Python, Qt, Linux (X11)_ |
+| <img src="assets/projects/thumb-veripkg.webp" width="64" height="42" alt="" /> | **[VeriPkg](https://github.com/Taresu/veripkg)** | Verify files downloaded outside package managers with honest trust tiers: OpenPGP signature, pinned SHA-256, or unverified. _· open source · Go, OpenPGP, SHA-256_ |
 
 ### For organizations
 
-| | Project | What it does |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Project | What it does |
 | :---: | :--- | :--- |
-| <img src="assets/projects/thumb-precoafiado.webp" width="52" height="34" alt="" /> | **[Preço Afiado](https://precoafiado.com.br/)** | Independent buying guides, label analysis & objective side-by-side comparison (`239` whey & creatine products verified from official labels, certifications, and published lab reports; no paid placements). _· live product, closed source · Python, SQLite, Astro, Cloudflare Workers_ |
-| <img src="assets/projects/thumb-portal.webp" width="52" height="34" alt="" /> | **[UTFPR Portal components](https://www.utfpr.edu.br/)** | Dynamic, responsive React/Volto blocks for the Plone 6 institutional portal on the Gov.br Design System 4.0 (UTFPR em Números, Grid Buttons, Form editor), plus GitLab CI/CD pipelines. _· live institutional · React, Volto, Plone 6, GitLab CI_ |
-| <img src="assets/projects/thumb-voip.webp" width="52" height="34" alt="" /> | **[VoIP Automation & Log4Shell fail2ban](https://thales-salata.dev/#projetos)** | Python/Selenium bot that migrated `~370` VoIP phones (static IP → DHCP), plus an Ansible/Molecule fail2ban role detecting obfuscated CVE-2021-44228 payloads. _· internal, case study · Python, Selenium, Ansible, Molecule_ |
+| <img src="assets/projects/thumb-precoafiado.webp" width="64" height="42" alt="" /> | **[Preço Afiado](https://precoafiado.com.br/)** | Independent buying guides, label analysis & objective side-by-side comparison (`239` whey & creatine products verified from official labels, certifications, and published lab reports; no paid placements). _· live product, closed source · Python, SQLite, Astro, Cloudflare Workers_ |
+| <img src="assets/projects/thumb-portal.webp" width="64" height="42" alt="" /> | **[UTFPR Portal components](https://www.utfpr.edu.br/)** | Dynamic, responsive React/Volto blocks for the Plone 6 institutional portal on the Gov.br Design System 4.0 (UTFPR em Números, Grid Buttons, Form editor), plus GitLab CI/CD pipelines. _· live institutional · React, Volto, Plone 6, GitLab CI_ |
+| <img src="assets/projects/thumb-voip.webp" width="64" height="42" alt="" /> | **[VoIP Automation & Log4Shell fail2ban](https://thales-salata.dev/#projetos)** | Python/Selenium bot that migrated `~370` VoIP phones (static IP → DHCP), plus an Ansible/Molecule fail2ban role detecting obfuscated CVE-2021-44228 payloads. _· internal, case study · Python, Selenium, Ansible, Molecule_ |
 
 ## Experience
 
