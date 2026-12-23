@@ -99,7 +99,7 @@ RkxBR3tpbmZyNF9hc19jMGRlX3MzY3VyaXR5X2FzX2g0Yml0fQ==
 <sub><code>echo RkxBR3tpbmZyNF9hc19jMGRlX3MzY3VyaXR5X2FzX2g0Yml0fQ== | base64 -d</code> · <a href="https://github.com/Taresu/Taresu/issues/new?title=%5BCTF%5D+Verify+flag&amp;body=FLAG%7Bpaste_decoded_flag_here%7D">Submit flag via GitHub Issue</a> to claim your handle below (strictly validated; no free-form text).</sub>
 
 <!-- CTF-SOLVERS:START -->
-**Verified solvers (0):** _none yet — be the first._
+**Verified solvers (1):** [@ift-salada](https://github.com/ift-salada)
 <!-- CTF-SOLVERS:END -->
 
 </details>
