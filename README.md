@@ -103,7 +103,7 @@ Outside work, I volunteer at [V.E.S.P.A.S](https://utfpr.curitiba.br/vespas/) (U
 </details>
 
 <!-- CTF-SOLVERS:START -->
-**Verified solvers (1):** [@ift-salada](https://github.com/ift-salada) <sub>2026-12-24</sub>
+**Verified solvers (1):** [@ift-salada](https://github.com/ift-salada) <sub>(2026-12-24)</sub>
 <!-- solvers:ift-salada@2026-12-24 -->
 <!-- CTF-SOLVERS:END -->
 

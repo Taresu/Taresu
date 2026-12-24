@@ -166,7 +166,7 @@ def render_solvers_block(solvers: list[Solver]) -> str:
     shown = solvers[:MAX_DISPLAYED_SOLVERS]
     links = " · ".join(
         f"[@{s.handle}](https://github.com/{s.handle})"
-        + (f" <sub>{s.since}</sub>" if s.since else "")
+        + (f" <sub>({s.since})</sub>" if s.since else "")
         for s in shown
     )
     dated = ",".join(

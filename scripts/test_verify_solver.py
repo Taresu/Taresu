@@ -71,15 +71,15 @@ class VerifySolverTests(unittest.TestCase):
         )
         self.assertEqual(status, "added")
         self.assertIn("**Verified solvers (1):** [@Alice-01](https://github.com/Alice-01)", updated)
-        self.assertIn("<sub>2026-01-02</sub>", updated)
+        self.assertIn("<sub>(2026-01-02)</sub>", updated)
 
         updated2, status2 = verify_solver.update_readme_text(
             updated, "Bob", since="2026-01-03"
         )
         self.assertEqual(status2, "added")
         self.assertIn(
-            "[@Alice-01](https://github.com/Alice-01) <sub>2026-01-02</sub> · "
-            "[@Bob](https://github.com/Bob) <sub>2026-01-03</sub>",
+            "[@Alice-01](https://github.com/Alice-01) <sub>(2026-01-02)</sub> · "
+            "[@Bob](https://github.com/Bob) <sub>(2026-01-03)</sub>",
             updated2,
         )
 
@@ -114,7 +114,7 @@ class VerifySolverTests(unittest.TestCase):
             )
             self.assertEqual(status, "added")
         self.assertIn("**Verified solvers (35):**", text)
-        self.assertIn("[@user29](https://github.com/user29) <sub>2026-01-02</sub> · …", text)
+        self.assertIn("[@user29](https://github.com/user29) <sub>(2026-01-02)</sub> · …", text)
         self.assertNotIn("[@user30]", text)
         # The hidden roster must still carry every solver, dates included.
         self.assertIn("user34@2026-01-02", text)
