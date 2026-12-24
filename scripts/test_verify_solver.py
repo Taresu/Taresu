@@ -3,6 +3,7 @@
 
 import hashlib
 import unittest
+from datetime import datetime, timezone
 
 import verify_solver
 
@@ -65,14 +66,19 @@ class VerifySolverTests(unittest.TestCase):
                 self.assertIsNone(verify_solver.validate_username(handle, actor))
 
     def test_update_readme_adds_and_deduplicates_case_insensitively(self) -> None:
-        updated, status = verify_solver.update_readme_text(SAMPLE_README, "Alice-01")
+        updated, status = verify_solver.update_readme_text(
+            SAMPLE_README, "Alice-01", since="2026-01-02"
+        )
         self.assertEqual(status, "added")
-        self.assertIn("**Verified solvers (1):** [@Alice-01](https://github.com/Alice-01)", updated)
+        self.assertIn("**Verified solvers (1):** [@Alice-01](https://github.com/Alice-01 ", updated)
 
-        updated2, status2 = verify_solver.update_readme_text(updated, "Bob")
+        updated2, status2 = verify_solver.update_readme_text(
+            updated, "Bob", since="2026-01-03"
+        )
         self.assertEqual(status2, "added")
         self.assertIn(
-            "**Verified solvers (2):** [@Alice-01](https://github.com/Alice-01) · [@Bob](https://github.com/Bob)",
+            "[@Alice-01](https://github.com/Alice-01 \"2026-01-02\") · "
+            "[@Bob](https://github.com/Bob \"2026-01-03\")",
             updated2,
         )
 
@@ -80,18 +86,63 @@ class VerifySolverTests(unittest.TestCase):
         self.assertEqual(status3, "already_recorded")
         self.assertEqual(unchanged, updated2)
 
+    def test_solvers_carry_dates_through_the_hidden_roster(self) -> None:
+        text, _ = verify_solver.update_readme_text(SAMPLE_README, "Alice", since="2026-01-02")
+        text, _ = verify_solver.update_readme_text(text, "Bob", since="2026-02-03")
+        self.assertIn("<!-- solvers:Alice@2026-01-02,Bob@2026-02-03 -->", text)
+
+        # Re-parsing the rendered block must recover both handles and their dates.
+        block = text.split(verify_solver.START_MARKER)[1].split(verify_solver.END_MARKER)[0]
+        parsed = verify_solver.parse_existing_solvers(block)
+        self.assertEqual([(s.handle, s.since) for s in parsed], [
+            ("Alice", "2026-01-02"),
+            ("Bob", "2026-02-03"),
+        ])
+
+    def test_legacy_undated_roster_still_parses(self) -> None:
+        block = "<!-- solvers:Alice,Bob -->\n**Verified solvers (2):** …"
+        parsed = verify_solver.parse_existing_solvers(block)
+        self.assertEqual([s.handle for s in parsed], ["Alice", "Bob"])
+        self.assertEqual([s.since for s in parsed], ["", ""])
+
     def test_max_displayed_solvers_cap(self) -> None:
         text = SAMPLE_README
         for i in range(35):
-            text, status = verify_solver.update_readme_text(text, f"user{i}")
+            text, status = verify_solver.update_readme_text(
+                text, f"user{i}", since="2026-01-02"
+            )
             self.assertEqual(status, "added")
         self.assertIn("**Verified solvers (35):**", text)
-        self.assertIn("[@user29](https://github.com/user29) · …", text)
+        self.assertIn('[@user29](https://github.com/user29 "2026-01-02") · …', text)
         self.assertNotIn("[@user30]", text)
+        # The hidden roster must still carry every solver, dates included.
+        self.assertIn("user34@2026-01-02", text)
 
     def test_missing_markers_raises(self) -> None:
         with self.assertRaises(ValueError):
             verify_solver.update_readme_text("# No markers here", "Taresu")
+
+    def test_account_age_gate(self) -> None:
+        now = datetime(2026, 6, 1, tzinfo=timezone.utc)
+        old = datetime(2026, 1, 1, tzinfo=timezone.utc)
+        fresh = datetime(2026, 5, 30, tzinfo=timezone.utc)
+        self.assertTrue(verify_solver.is_account_old_enough(old, now))
+        self.assertFalse(verify_solver.is_account_old_enough(fresh, now))
+        # Exactly 7 days old is eligible; a missing date fails closed.
+        self.assertTrue(
+            verify_solver.is_account_old_enough(
+                datetime(2026, 5, 25, tzinfo=timezone.utc), now
+            )
+        )
+        self.assertFalse(verify_solver.is_account_old_enough(None, now))
+
+    def test_parse_github_timestamp(self) -> None:
+        self.assertEqual(
+            verify_solver.parse_github_timestamp("2024-01-02T03:04:05Z"),
+            datetime(2024, 1, 2, 3, 4, 5, tzinfo=timezone.utc),
+        )
+        self.assertIsNone(verify_solver.parse_github_timestamp(""))
+        self.assertIsNone(verify_solver.parse_github_timestamp("not a date"))
 
     def test_close_payload_redacts_flag_body(self) -> None:
         payload = verify_solver.build_close_payload("completed")
