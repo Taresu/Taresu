@@ -85,6 +85,15 @@ class VerifySolverTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             verify_solver.update_readme_text("# No markers here", "Taresu")
 
+    def test_close_payload_redacts_flag_body(self) -> None:
+        payload = verify_solver.build_close_payload("completed")
+        self.assertEqual(payload["state"], "closed")
+        self.assertEqual(payload["state_reason"], "completed")
+        self.assertEqual(payload["body"], verify_solver.REDACTED_BODY)
+        # The redacted body must not carry any part of the real flag.
+        self.assertNotIn("FLAG{", str(payload["body"]))
+        self.assertNotIn(VALID_FLAG, str(payload["body"]))
+
 
 if __name__ == "__main__":
     unittest.main()

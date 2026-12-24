@@ -36,8 +36,21 @@ MSG_INVALID_FLAG = (
     "Verification failed — the submitted payload did not match the expected SHA-256 digest. "
     "Double-check your Base64 decode and try again."
 )
-MSG_ADDED = "Verified! Your handle has been added to the Hall of Solvers."
-MSG_ALREADY = "Verified! Your handle is already in the Hall of Solvers."
+MSG_ADDED = (
+    "Verified! Your handle has been added to the Hall of Solvers. "
+    "Your submission body was redacted to keep the challenge fair for other solvers."
+)
+MSG_ALREADY = (
+    "Verified! Your handle is already in the Hall of Solvers. "
+    "Your submission body was redacted to keep the challenge fair for other solvers."
+)
+
+# Submissions carry the plaintext flag in a public issue. The body is overwritten on
+# close so a solved challenge does not hand the answer to everyone else.
+REDACTED_BODY = (
+    "_(Submission redacted — the flag is intentionally not kept in a public issue, "
+    "so other solvers still have to find it themselves.)_"
+)
 
 
 def validate_username(username: str, actor_type: str = "User") -> str | None:
@@ -134,19 +147,21 @@ def _github_api_request(
         resp.read()
 
 
+def build_close_payload(state_reason: str) -> dict[str, object]:
+    """Build the issue PATCH payload: close it and redact the flag-bearing body."""
+    return {"state": "closed", "state_reason": state_reason, "body": REDACTED_BODY}
+
+
 def close_issue(
     repo: str, issue_number: int, token: str, comment_body: str, state_reason: str
 ) -> None:
-    """Post a static comment and close the CTF submission issue."""
+    """Redact the submission body, post a static comment, and close the issue."""
     if not REPO_RE.fullmatch(repo):
         raise ValueError("Invalid repository slug")
     base_url = f"https://api.github.com/repos/{repo}/issues/{issue_number}"
     _github_api_request("POST", f"{base_url}/comments", token, {"body": comment_body})
     _github_api_request(
-        "PATCH",
-        base_url,
-        token,
-        {"state": "closed", "state_reason": state_reason},
+        "PATCH", base_url, token, build_close_payload(state_reason)
     )
 
 
