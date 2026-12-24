@@ -165,9 +165,8 @@ def render_solvers_block(solvers: list[Solver]) -> str:
         return "**Verified solvers (0):** _none yet — be the first._"
     shown = solvers[:MAX_DISPLAYED_SOLVERS]
     links = " · ".join(
-        f'[@{s.handle}](https://github.com/{s.handle} "{s.since}")'
-        if s.since
-        else f"[@{s.handle}](https://github.com/{s.handle})"
+        f"[@{s.handle}](https://github.com/{s.handle})"
+        + (f" <sub>{s.since}</sub>" if s.since else "")
         for s in shown
     )
     dated = ",".join(
