@@ -205,7 +205,8 @@ def main() -> int:
         os.replace(tmp_path, readme_path)
 
     maybe_close(MSG_ADDED if status == "added" else MSG_ALREADY, "completed")
-    print(f"status={status}")
+    suffix = " (dry_run, README not written)" if dry_run else ""
+    print(f"status={status}{suffix}")
     return 0
 
 
