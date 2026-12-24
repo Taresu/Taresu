@@ -87,11 +87,19 @@ Outside work, I volunteer at [V.E.S.P.A.S](https://utfpr.curitiba.br/vespas/) (U
   <sub>My surname is <strong>Salata</strong>. Smudge has strong opinions about salad. We reached a truce.</sub>
 </p>
 
+<details>
+<summary><sub><code>$ <a href="https://github.com/Taresu/veripkg">veripkg</a> --inspect --hidden</code></sub></summary>
+<br />
+
 <!--
   RkxBR3t0aDNfMG4xMG5faDRzX200bnlfbDR5M3JzfQ==
 
   If you got this far, you know what to do with it.
 -->
+
+<sub>Verify it the way <a href="https://github.com/Taresu/veripkg">VeriPkg</a> would: the answer is pinned by its SHA-256, not by trust.</sub>
+
+</details>
 </details>
 
 <!-- CTF-SOLVERS:START -->
