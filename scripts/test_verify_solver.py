@@ -1,15 +1,17 @@
 #!/usr/bin/env python3
 """Unit tests for the hardened CTF Hall of Solvers verifier."""
 
-import base64
+import hashlib
 import unittest
 
 import verify_solver
 
 
-VALID_FLAG = base64.b64decode(
-    "RkxBR3tpbmZyNF9hc19jMGRlX3MzY3VyaXR5X2FzX2g0Yml0fQ=="
-).decode("utf-8")
+# Tests use their own synthetic flag and digest. They must never read the real one:
+# a test that locates the README blob would hand any agent reading this repo both the
+# location and the encoding of the answer.
+VALID_FLAG = "FLAG{unit_test_fixture}"
+TEST_FLAG_SHA256 = hashlib.sha256(VALID_FLAG.encode("utf-8")).hexdigest()
 
 SAMPLE_README = """# Profile
 
@@ -27,13 +29,19 @@ SAMPLE_README = """# Profile
 class VerifySolverTests(unittest.TestCase):
     def test_valid_flag_with_surrounding_text(self) -> None:
         body = f"  hello\n{VALID_FLAG}\nthanks!  "
-        self.assertTrue(verify_solver.extract_and_verify_flag(body))
+        self.assertTrue(
+            verify_solver.extract_and_verify_flag(body, TEST_FLAG_SHA256)
+        )
 
     def test_wrong_empty_or_oversized_flag_rejected(self) -> None:
-        self.assertFalse(verify_solver.extract_and_verify_flag(""))
-        self.assertFalse(verify_solver.extract_and_verify_flag("FLAG{wrong_flag}"))
+        self.assertFalse(verify_solver.extract_and_verify_flag("", TEST_FLAG_SHA256))
+        self.assertFalse(
+            verify_solver.extract_and_verify_flag("FLAG{wrong_flag}", TEST_FLAG_SHA256)
+        )
         padded = ("x" * 5000) + VALID_FLAG
-        self.assertFalse(verify_solver.extract_and_verify_flag(padded))
+        self.assertFalse(
+            verify_solver.extract_and_verify_flag(padded, TEST_FLAG_SHA256)
+        )
 
     def test_validate_username_allowlist(self) -> None:
         self.assertEqual(verify_solver.validate_username("Taresu", "User"), "Taresu")
@@ -84,6 +92,15 @@ class VerifySolverTests(unittest.TestCase):
     def test_missing_markers_raises(self) -> None:
         with self.assertRaises(ValueError):
             verify_solver.update_readme_text("# No markers here", "Taresu")
+
+    def test_close_payload_redacts_flag_body(self) -> None:
+        payload = verify_solver.build_close_payload("completed")
+        self.assertEqual(payload["state"], "closed")
+        self.assertEqual(payload["state_reason"], "completed")
+        self.assertEqual(payload["body"], verify_solver.REDACTED_BODY)
+        # The redacted body must not carry any part of the real flag.
+        self.assertNotIn("FLAG{", str(payload["body"]))
+        self.assertNotIn(VALID_FLAG, str(payload["body"]))
 
 
 if __name__ == "__main__":

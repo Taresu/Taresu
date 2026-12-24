@@ -13,7 +13,7 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 
-EXPECTED_FLAG_SHA256 = "26e781a4b9634f786b74a55c6c68f398b7672442503fb0f49791786b3a210521"
+EXPECTED_FLAG_SHA256 = "f2c7e957dbe2022b95ad9fb3df0eb01459abf6f6ba21a15cca0e77e091c12ef2"
 
 USERNAME_RE = re.compile(r"^[A-Za-z0-9](?:[A-Za-z0-9-]{0,37}[A-Za-z0-9])?$")
 REPO_RE = re.compile(r"^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$")
@@ -36,8 +36,21 @@ MSG_INVALID_FLAG = (
     "Verification failed — the submitted payload did not match the expected SHA-256 digest. "
     "Double-check your Base64 decode and try again."
 )
-MSG_ADDED = "Verified! Your handle has been added to the Hall of Solvers."
-MSG_ALREADY = "Verified! Your handle is already in the Hall of Solvers."
+MSG_ADDED = (
+    "Verified! Your handle has been added to the Hall of Solvers. "
+    "Your submission body was redacted to keep the challenge fair for other solvers."
+)
+MSG_ALREADY = (
+    "Verified! Your handle is already in the Hall of Solvers. "
+    "Your submission body was redacted to keep the challenge fair for other solvers."
+)
+
+# Submissions carry the plaintext flag in a public issue. The body is overwritten on
+# close so a solved challenge does not hand the answer to everyone else.
+REDACTED_BODY = (
+    "_(Submission redacted — the flag is intentionally not kept in a public issue, "
+    "so other solvers still have to find it themselves.)_"
+)
 
 
 def validate_username(username: str, actor_type: str = "User") -> str | None:
@@ -49,12 +62,15 @@ def validate_username(username: str, actor_type: str = "User") -> str | None:
     return username
 
 
-def extract_and_verify_flag(issue_body: str) -> bool:
+def extract_and_verify_flag(
+    issue_body: str, expected_sha256: str | None = None
+) -> bool:
     """Verify whether any bounded FLAG{...} candidate matches the expected SHA-256."""
+    expected = expected_sha256 or EXPECTED_FLAG_SHA256
     bounded = (issue_body or "")[:MAX_BODY_SCAN_CHARS]
     for candidate in FLAG_RE.findall(bounded):
         digest = hashlib.sha256(candidate.encode("utf-8")).hexdigest()
-        if hmac.compare_digest(digest, EXPECTED_FLAG_SHA256):
+        if hmac.compare_digest(digest, expected):
             return True
     return False
 
@@ -134,19 +150,21 @@ def _github_api_request(
         resp.read()
 
 
+def build_close_payload(state_reason: str) -> dict[str, object]:
+    """Build the issue PATCH payload: close it and redact the flag-bearing body."""
+    return {"state": "closed", "state_reason": state_reason, "body": REDACTED_BODY}
+
+
 def close_issue(
     repo: str, issue_number: int, token: str, comment_body: str, state_reason: str
 ) -> None:
-    """Post a static comment and close the CTF submission issue."""
+    """Redact the submission body, post a static comment, and close the issue."""
     if not REPO_RE.fullmatch(repo):
         raise ValueError("Invalid repository slug")
     base_url = f"https://api.github.com/repos/{repo}/issues/{issue_number}"
     _github_api_request("POST", f"{base_url}/comments", token, {"body": comment_body})
     _github_api_request(
-        "PATCH",
-        base_url,
-        token,
-        {"state": "closed", "state_reason": state_reason},
+        "PATCH", base_url, token, build_close_payload(state_reason)
     )
 
 
@@ -190,7 +208,8 @@ def main() -> int:
         os.replace(tmp_path, readme_path)
 
     maybe_close(MSG_ADDED if status == "added" else MSG_ALREADY, "completed")
-    print(f"status={status}")
+    suffix = " (dry_run, README not written)" if dry_run else ""
+    print(f"status={status}{suffix}")
     return 0
 
 

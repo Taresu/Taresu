@@ -27,6 +27,25 @@ jobs:
         with:
           python-version: '3.12'
 
+      - name: Check README flag matches the expected digest
+        run: |
+          python3 - <<'PY'
+          import base64, hashlib, re, sys
+          from pathlib import Path
+
+          sys.path.insert(0, "scripts")
+          from verify_solver import EXPECTED_FLAG_SHA256
+
+          readme = Path("README.md").read_text(encoding="utf-8")
+          blob = re.search(r"RkxBR3[A-Za-z0-9+/=]*", readme)
+          if blob is None:
+              sys.exit("README has no flag blob")
+          flag = base64.b64decode(blob.group(0)).decode("utf-8")
+          digest = hashlib.sha256(flag.encode("utf-8")).hexdigest()
+          if digest != EXPECTED_FLAG_SHA256:
+              sys.exit("README flag and EXPECTED_FLAG_SHA256 have drifted apart")
+          PY
+
       - name: Verify CTF flag and update Hall of Solvers
         env:
           ISSUE_TITLE: ${{ github.event.issue.title }}

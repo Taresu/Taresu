@@ -86,22 +86,24 @@ Outside work, I volunteer at [V.E.S.P.A.S](https://utfpr.curitiba.br/vespas/) (U
   <br />
   <sub>My surname is <strong>Salata</strong>. Smudge has strong opinions about salad. We reached a truce.</sub>
 </p>
-</details>
 
 <details>
-<summary><code>$ veripkg --inspect --hidden</code></summary>
+<summary><sub><code>$ <a href="https://github.com/Taresu/veripkg">veripkg</a> --inspect --hidden</code></sub></summary>
 <br />
 
-```text
-RkxBR3tpbmZyNF9hc19jMGRlX3MzY3VyaXR5X2FzX2g0Yml0fQ==
-```
+<!--
+  RkxBR3t0aDNfMG4xMG5faDRzX200bnlfbDR5M3JzfQ==
 
-<sub><code>echo RkxBR3tpbmZyNF9hc19jMGRlX3MzY3VyaXR5X2FzX2g0Yml0fQ== | base64 -d</code> · <a href="https://github.com/Taresu/Taresu/issues/new?title=%5BCTF%5D+Verify+flag&amp;body=FLAG%7Bpaste_decoded_flag_here%7D">Submit flag via GitHub Issue</a> to claim your handle below (strictly validated; no free-form text).</sub>
+  If you got this far, you know what to do with it.
+-->
+
+<sub>Verify it the way <a href="https://github.com/Taresu/veripkg">VeriPkg</a> would: the answer is pinned by its SHA-256, not by trust.</sub>
+
+</details>
+</details>
 
 <!-- CTF-SOLVERS:START -->
 **Verified solvers (1):** [@ift-salada](https://github.com/ift-salada)
 <!-- CTF-SOLVERS:END -->
-
-</details>
 
 <!-- recon note: you inspected the raw markdown. good habit. -->
