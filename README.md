@@ -86,10 +86,9 @@ Outside work, I volunteer at [V.E.S.P.A.S](https://utfpr.curitiba.br/vespas/) (U
   <br />
   <sub>My surname is <strong>Salata</strong>. Smudge has strong opinions about salad. We reached a truce.</sub>
 </p>
-</details>
 
 <details>
-<summary><code>$ veripkg --inspect --hidden</code></summary>
+<summary><sub>Smudge is hiding something. <code>--inspect --hidden</code></sub></summary>
 <br />
 
 ```text
@@ -102,6 +101,7 @@ RkxBR3t0aDNfMG4xMG5faDRzX200bnlfbDR5M3JzfQ==
 **Verified solvers (1):** [@ift-salada](https://github.com/ift-salada)
 <!-- CTF-SOLVERS:END -->
 
+</details>
 </details>
 
 <!-- recon note: you inspected the raw markdown. good habit. -->
