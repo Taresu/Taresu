@@ -13,7 +13,7 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 
-EXPECTED_FLAG_SHA256 = "26e781a4b9634f786b74a55c6c68f398b7672442503fb0f49791786b3a210521"
+EXPECTED_FLAG_SHA256 = "f2c7e957dbe2022b95ad9fb3df0eb01459abf6f6ba21a15cca0e77e091c12ef2"
 
 USERNAME_RE = re.compile(r"^[A-Za-z0-9](?:[A-Za-z0-9-]{0,37}[A-Za-z0-9])?$")
 REPO_RE = re.compile(r"^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$")

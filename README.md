@@ -93,10 +93,10 @@ Outside work, I volunteer at [V.E.S.P.A.S](https://utfpr.curitiba.br/vespas/) (U
 <br />
 
 ```text
-RkxBR3tpbmZyNF9hc19jMGRlX3MzY3VyaXR5X2FzX2g0Yml0fQ==
+RkxBR3t0aDNfMG4xMG5faDRzX200bnlfbDR5M3JzfQ==
 ```
 
-<sub><code>echo RkxBR3tpbmZyNF9hc19jMGRlX3MzY3VyaXR5X2FzX2g0Yml0fQ== | base64 -d</code> · <a href="https://github.com/Taresu/Taresu/issues/new?title=%5BCTF%5D+Verify+flag&amp;body=FLAG%7Bpaste_decoded_flag_here%7D">Submit flag via GitHub Issue</a> to claim your handle below (strictly validated; no free-form text).</sub>
+<sub><a href="https://github.com/Taresu/Taresu/issues/new?title=%5BCTF%5D+Verify+flag">Submit flag via GitHub Issue</a> to claim your handle below (strictly validated; no free-form text).</sub>
 
 <!-- CTF-SOLVERS:START -->
 **Verified solvers (1):** [@ift-salada](https://github.com/ift-salada)

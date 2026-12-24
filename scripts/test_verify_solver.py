@@ -2,14 +2,24 @@
 """Unit tests for the hardened CTF Hall of Solvers verifier."""
 
 import base64
+import hashlib
+import re
 import unittest
+from pathlib import Path
 
 import verify_solver
 
 
-VALID_FLAG = base64.b64decode(
-    "RkxBR3tpbmZyNF9hc19jMGRlX3MzY3VyaXR5X2FzX2g0Yml0fQ=="
-).decode("utf-8")
+def _load_flag_from_readme() -> str:
+    """Pull the Base64 blob out of README.md so no second copy of the flag lives here."""
+    readme = (Path(__file__).resolve().parent.parent / "README.md").read_text(encoding="utf-8")
+    blob = re.search(r"RkxBR3[A-Za-z0-9+/=]*", readme)
+    if blob is None:
+        raise RuntimeError("No Base64 flag blob found in README.md")
+    return base64.b64decode(blob.group(0)).decode("utf-8")
+
+
+VALID_FLAG = _load_flag_from_readme()
 
 SAMPLE_README = """# Profile
 
@@ -84,6 +94,11 @@ class VerifySolverTests(unittest.TestCase):
     def test_missing_markers_raises(self) -> None:
         with self.assertRaises(ValueError):
             verify_solver.update_readme_text("# No markers here", "Taresu")
+
+    def test_readme_flag_matches_expected_digest(self) -> None:
+        """The README blob and EXPECTED_FLAG_SHA256 must never drift apart."""
+        digest = hashlib.sha256(VALID_FLAG.encode("utf-8")).hexdigest()
+        self.assertEqual(digest, verify_solver.EXPECTED_FLAG_SHA256)
 
     def test_close_payload_redacts_flag_body(self) -> None:
         payload = verify_solver.build_close_payload("completed")
