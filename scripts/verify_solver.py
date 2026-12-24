@@ -62,12 +62,15 @@ def validate_username(username: str, actor_type: str = "User") -> str | None:
     return username
 
 
-def extract_and_verify_flag(issue_body: str) -> bool:
+def extract_and_verify_flag(
+    issue_body: str, expected_sha256: str | None = None
+) -> bool:
     """Verify whether any bounded FLAG{...} candidate matches the expected SHA-256."""
+    expected = expected_sha256 or EXPECTED_FLAG_SHA256
     bounded = (issue_body or "")[:MAX_BODY_SCAN_CHARS]
     for candidate in FLAG_RE.findall(bounded):
         digest = hashlib.sha256(candidate.encode("utf-8")).hexdigest()
-        if hmac.compare_digest(digest, EXPECTED_FLAG_SHA256):
+        if hmac.compare_digest(digest, expected):
             return True
     return False
 

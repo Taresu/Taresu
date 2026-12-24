@@ -87,21 +87,15 @@ Outside work, I volunteer at [V.E.S.P.A.S](https://utfpr.curitiba.br/vespas/) (U
   <sub>My surname is <strong>Salata</strong>. Smudge has strong opinions about salad. We reached a truce.</sub>
 </p>
 
-<details>
-<summary><sub>Smudge is hiding something. <code>--inspect --hidden</code></sub></summary>
-<br />
+<!--
+  RkxBR3t0aDNfMG4xMG5faDRzX200bnlfbDR5M3JzfQ==
 
-```text
-RkxBR3t0aDNfMG4xMG5faDRzX200bnlfbDR5M3JzfQ==
-```
-
-<sub><a href="https://github.com/Taresu/Taresu/issues/new?title=%5BCTF%5D+Verify+flag">Submit flag via GitHub Issue</a> to claim your handle below (strictly validated; no free-form text).</sub>
+  If you got this far, you know what to do with it.
+-->
+</details>
 
 <!-- CTF-SOLVERS:START -->
 **Verified solvers (1):** [@ift-salada](https://github.com/ift-salada)
 <!-- CTF-SOLVERS:END -->
-
-</details>
-</details>
 
 <!-- recon note: you inspected the raw markdown. good habit. -->
