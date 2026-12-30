@@ -8,7 +8,7 @@
   </a>
 </p>
 
-<p align="center"><a href="https://thales-salata.dev/?lang=en">Portfolio</a> &nbsp;&middot;&nbsp; <a href="https://github.com/Taresu/vagaxcore">VagaXcore</a> &nbsp;&middot;&nbsp; <a href="https://github.com/Taresu/veripkg">VeriPkg</a> &nbsp;&middot;&nbsp; <a href="https://github.com/Taresu/Guide2Achieve">Guide2Achieve</a> &nbsp;&middot;&nbsp; <a href="https://precoafiado.com.br/">Preço Afiado</a> &nbsp;&middot;&nbsp; <a href="https://www.linkedin.com/in/thales-sgarbi-salata/">LinkedIn</a> &nbsp;&middot;&nbsp; <a href="https://discordapp.com/users/465193196608159754">Discord (tsalada)</a> &nbsp;&middot;&nbsp; <a href="mailto:thales.salata@gmail.com">Email</a></p>
+<p align="center"><a href="https://thales-salata.dev/?lang=en">Portfolio</a> &nbsp;&nbsp;|&nbsp;&nbsp; <a href="https://github.com/Taresu/vagaxcore">VagaXcore</a> &nbsp;&middot;&nbsp; <a href="https://github.com/Taresu/veripkg">VeriPkg</a> &nbsp;&middot;&nbsp; <a href="https://github.com/Taresu/Guide2Achieve">Guide2Achieve</a> &nbsp;&middot;&nbsp; <a href="https://precoafiado.com.br/">Preço Afiado</a> &nbsp;&nbsp;|&nbsp;&nbsp; <a href="https://www.linkedin.com/in/thales-sgarbi-salata/">LinkedIn</a> &nbsp;&middot;&nbsp; <a href="https://discordapp.com/users/465193196608159754">Discord (tsalada)</a> &nbsp;&middot;&nbsp; <a href="mailto:thales.salata@gmail.com">Email</a></p>
 
 ---
 
