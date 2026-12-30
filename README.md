@@ -37,9 +37,9 @@ Outside work, I volunteer at [V.E.S.P.A.S](https://utfpr.curitiba.br/vespas/) (U
 
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Project | What it does |
 | :---: | :--- | :--- |
-| <img src="assets/projects/thumb-guide2achieve.webp" width="64" height="42" alt="" /> | **[Guide2Achieve](https://github.com/Taresu/Guide2Achieve)** | Every Steam achievement you unlock becomes a trophy, right on top of your game, with tiers set by global rarity. _· open source, pre-release · Python, Qt, Linux (X11)_ |
-| <img src="assets/projects/thumb-veripkg.webp" width="64" height="42" alt="" /> | **[VeriPkg](https://github.com/Taresu/veripkg)** | Verify files downloaded outside package managers with honest trust tiers: OpenPGP signature, pinned SHA-256, or unverified. _· open source · Go, OpenPGP, SHA-256_ |
 | <img src="assets/projects/thumb-vagaxcore.webp" width="64" height="42" alt="" /> | **[VagaXcore](https://github.com/Taresu/vagaxcore)** | Local-first job aggregator for Brazil with no login or auto-apply: strips hidden text from public postings, scores resume Fit (`0–100`) with transparent rules, flags scope creep, and tracks applications in a local Kanban board ([download & docs](https://vagaxcore.thales-salata.dev/)). _· open source, v1.0 · Python, Flask, Docker_ |
+| <img src="assets/projects/thumb-veripkg.webp" width="64" height="42" alt="" /> | **[VeriPkg](https://github.com/Taresu/veripkg)** | Verify files downloaded outside package managers with honest trust tiers: OpenPGP signature, pinned SHA-256, or unverified. _· open source · Go, OpenPGP, SHA-256_ |
+| <img src="assets/projects/thumb-guide2achieve.webp" width="64" height="42" alt="" /> | **[Guide2Achieve](https://github.com/Taresu/Guide2Achieve)** | Every Steam achievement you unlock becomes a trophy, right on top of your game, with tiers set by global rarity. _· open source, pre-release · Python, Qt, Linux (X11)_ |
 
 <p align="center">
   <picture>
